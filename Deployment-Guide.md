@@ -1,0 +1,2 @@
+Discussion Questions Did you deploy last Trimester? Yes, on the Pi Any success stories? no Do you understand need for deployment?
+What do you need to get started? A RPI and a computer AWS or RPi? Pi How frequently do you plan to update your deployment? Every week on Friday at 9pm Do you plan to deploy from multiple branches or forks? Multiple forks
