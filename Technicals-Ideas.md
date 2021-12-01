@@ -1,3 +1,10 @@
- * Request tutoring sessions with different Del Norte tutoring sites
+ * Request/schedule tutoring sessions with different Del Norte tutoring sites
  * View a calendar or planner that shows scheduled tutoring sessions on account
  * 2 theme modes 
+ * see the list of tutors and tutees 
+ * fill out a form for what tutoring you need 
+ * create accounts for both tutors and tutees 
+ * 
+ * 
+ * 
+ * 
