@@ -1,2 +1,16 @@
 Discussion Questions Did you deploy last Trimester? Yes, on the Pi Any success stories? no Do you understand need for deployment?
 What do you need to get started? A RPI and a computer AWS or RPi? Pi How frequently do you plan to update your deployment? Every week on Friday at 9pm Do you plan to deploy from multiple branches or forks? Multiple forks
+
+
+Raspberry Pi - Setting Up Java Web
+
+Installing necessary packages:
+- [ ] sudo apt update & sudo apt upgrade
+- [ ] sudo apt install default-jre default-jdk maven
+Cloning repository:
+cd → cd ~ → navigate to home directory
+git clone https://github.com/ridhimainukurti/valid.git
+cd valid
+sudo mvn spring-boot:run
+Testing the localhost browser:
+localhost:8080
