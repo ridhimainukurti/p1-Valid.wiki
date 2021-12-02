@@ -6,3 +6,7 @@ TutorVUE:
     * See tutors
     * Fill out form for tutoring times
     * Accounts for tutors and tutees 
+
+Search Guidelines:
+* Have a table that has all the webpages >> the search on the navbar queries this table
+* Page search for different tutors
