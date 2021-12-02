@@ -17,7 +17,7 @@ Creating Web
 - [ ] sudo systemctl start valid
 - [ ] sudo systemctl status valid
 - [ ] cd /etc/nginx/sites-available
-- [ ] sudo ln -s /etc/nginx/sites-available/AllHailTheHolyScrumMaster /etc/nginx/sites-enabled
+- [ ] sudo ln -s /etc/nginx/sites-available/valid /etc/nginx/sites-enabled
 - [ ] sudo nginx -t
 - [ ] sudo systemctl restart nginx
 
@@ -44,4 +44,5 @@ Run and enable your service file
 - [ ] sudo systemctl enable valid
 
 Discussion Questions:
-Last trimester, Risa deployed on her Pi. Last year in CSP, she has been very successful but this year in CSA, she has been running into some b=problems regarding spring boot and the service/jar files. She has been reaching out to Grace Le and Chris Rubin for help. In order to begin deployment, a raspberry pi is necessary. This trimester, we are planning on updating the deployment every Friday at 9 pm for the website to be fully up to date. We are also planning on deploying from forks. 
+Deployment: Every Friday 9pm
+Policy: All work must be pushed by Thursday night, 24 hours  before deployment
