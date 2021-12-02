@@ -8,3 +8,7 @@
  * school schedule that highlights tutorial times
  * form highlighting which tutoring sessions you are interested
  * send notifications to you once appointment is scheduled
+
+Search Requirements:
+* Have an overall search on the navbar that searches the entire site
+* Have a specific search on a singular page that queries a specific table 
