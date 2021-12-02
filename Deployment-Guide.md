@@ -7,10 +7,10 @@ Raspberry Pi - Setting Up Java Web
 Installing necessary packages:
 - [ ] sudo apt update & sudo apt upgrade
 - [ ] sudo apt install default-jre default-jdk maven
+
 Cloning repository:
-cd → cd ~ → navigate to home directory
-git clone https://github.com/ridhimainukurti/valid.git
-cd valid
-sudo mvn spring-boot:run
-Testing the localhost browser:
-localhost:8080
+- [ ] cd → cd ~ → navigate to home directory
+- [ ] git clone https://github.com/ridhimainukurti/valid.git
+- [ ] cd valid
+- [ ] sudo mvn spring-boot:run
+- [ ] Testing the localhost browser:localhost:8080
