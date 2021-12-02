@@ -1,7 +1,7 @@
-# How Layouts Work
+## How Layouts Work
 
-# About Us Page 
+## About Us Page 
 
-# Covering SASS
+## Covering SASS
 
-## Primary and Secondary Colors
+### Primary and Secondary Colors
