@@ -14,3 +14,16 @@ Cloning repository:
 - [ ] cd valid
 - [ ] sudo mvn spring-boot:run
 - [ ] Testing the localhost browser:localhost:8080
+
+Creating Web
+- [ ] cd /etc/systemd/system/
+- [ ] sudo valid.service
+- [ ] sudo systemctl start valid
+- [ ] sudo systemctl status valid
+- [ ] cd /etc/nginx/sites-available
+- [ ] sudo ln -s /etc/nginx/sites-available/AllHailTheHolyScrumMaster /etc/nginx/sites-enabled
+- [ ] sudo nginx -t
+- [ ] sudo systemctl restart nginx
+
+Freenom (domain name)
+- [ ]  [Step by Step Guide](https://docs.google.com/document/d/1nODveWp0jBzj4ZpFLgWCWTOXzLAHAPUhAQYmZJ4LhyU/edit)  
