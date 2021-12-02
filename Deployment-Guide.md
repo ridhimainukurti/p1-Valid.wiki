@@ -1,7 +1,3 @@
-Discussion Questions Did you deploy last Trimester? Yes, on the Pi Any success stories? no Do you understand need for deployment?
-What do you need to get started? A RPI and a computer AWS or RPi? Pi How frequently do you plan to update your deployment? Every week on Friday at 9pm Do you plan to deploy from multiple branches or forks? Multiple forks
-
-
 Raspberry Pi - Setting Up Java Web
 
 Installing necessary packages:
@@ -47,3 +43,5 @@ Run and enable your service file
 - [ ] systemctl status valid
 - [ ] sudo systemctl enable valid
 
+Discussion Questions:
+Last trimester, Risa deployed on her Pi. Last year in CSP, she has been very successful but this year in CSA, she has been running into some b=problems regarding spring boot and the service/jar files. She has been reaching out to Grace Le and Chris Rubin for help. In order to begin deployment, a raspberry pi is necessary. This trimester, we are planning on updating the deployment every Friday at 9 pm for the website to be fully up to date. We are also planning on deploying from forks. 
