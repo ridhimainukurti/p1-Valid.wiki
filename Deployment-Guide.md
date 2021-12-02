@@ -27,3 +27,23 @@ Creating Web
 
 Freenom (domain name)
 - [ ]  [Step by Step Guide](https://docs.google.com/document/d/1nODveWp0jBzj4ZpFLgWCWTOXzLAHAPUhAQYmZJ4LhyU/edit)  
+
+Service File
+- [ ] sudo nano /etc/systemd/system/valid.service
+[Unit]
+Description=Java
+After=network.target
+
+[Service]
+User=pi
+Restart=always
+ExecStart=java -jar /home/pi/valid/target/csa-0.0.1-SNAPSHOT.jar
+
+[Install]
+WantedBy=multi-user.target 
+Run and enable your service file
+
+- [ ] sudo systemctl start valid
+- [ ] systemctl status valid
+- [ ] sudo systemctl enable valid
+
