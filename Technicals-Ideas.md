@@ -4,7 +4,7 @@
  * see the list of tutors and tutees 
  * fill out a form for what tutoring you need 
  * create accounts for both tutors and tutees 
- * 
- * 
- * 
- * 
+ * list of all the tutors and tutees
+ * school schedule that highlights tutorial times
+ * form highlighting which tutoring sessions you are interested
+ * send notifications to you once appointment is scheduled
