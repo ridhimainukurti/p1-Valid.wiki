@@ -13,6 +13,8 @@
  * Able to edit body and title, however, all other stylistic elements must come from layout(then able to keep uniformity across all site)
 
 ## Covering SASS
+ * Resources:
+   *  
 
 ### Primary and Secondary Colors
  * Primary navy blue: #000080
