@@ -1,4 +1,9 @@
-## How Layouts Work
+## Valid Templates
+ * index.html
+ * layout.html
+ * fragments
+   * nav
+   * footer
 
 ## About Us Page 
 
