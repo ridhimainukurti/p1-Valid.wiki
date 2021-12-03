@@ -45,4 +45,4 @@ Run and enable your service file
 
 Discussion Questions:
 Deployment: Every Friday 9pm
-Policy: All work must be pushed by Thursday night, 24 hours  before deployment
+Policy: All work must be pushed by Thursday night, 24 hours  before deployment in order to be in the most updated pull
