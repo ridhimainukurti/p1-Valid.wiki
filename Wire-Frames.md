@@ -14,7 +14,8 @@
 
 ## Covering SASS
  * Resources:
-   *  
+   * [Bootstrap](https://getbootstrap.com/docs/5.0/getting-started/introduction/#starter-template)
+   * [Customizing SASS](https://getbootstrap.com/docs/5.0/customize/sass/)
 
 ### Primary and Secondary Colors
  * Primary navy blue: #000080
