@@ -10,3 +10,8 @@ Project Brainstorm:
     * See tutors
     * Fill out form for tutoring times
     * accounts for tutors and tutees 
+
+Search Applications
+* Searching students
+* Searching for webpages
+* Searching the table for different aspects of the site
