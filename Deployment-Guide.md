@@ -7,17 +7,17 @@ Installing necessary packages:
 Cloning repository:
 - [ ] cd → cd ~ → navigate to home directory
 - [ ] git clone https://github.com/ridhimainukurti/valid.git
-- [ ] cd valid
+- [ ] cd p1-Valid
 - [ ] sudo mvn spring-boot:run
 - [ ] Testing the localhost browser:localhost:8080
 
 Creating Web
 - [ ] cd /etc/systemd/system/
-- [ ] sudo valid.service
-- [ ] sudo systemctl start valid
-- [ ] sudo systemctl status valid
+- [ ] sudo nano p1-Valid.service
+- [ ] sudo systemctl start p1-Valid
+- [ ] sudo systemctl status p1-Valid
 - [ ] cd /etc/nginx/sites-available
-- [ ] sudo ln -s /etc/nginx/sites-available/valid /etc/nginx/sites-enabled
+- [ ] sudo ln -s /etc/nginx/sites-available/p1-Valid /etc/nginx/sites-enabled
 - [ ] sudo nginx -t
 - [ ] sudo systemctl restart nginx
 
