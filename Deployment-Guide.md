@@ -33,11 +33,11 @@ After=network.target
 [Service]
 User=pi
 Restart=always
-ExecStart=java -jar /home/pi/valid/target/csa-0.0.1-SNAPSHOT.jar
+ExecStart=java -jar /home/pi/p1-Valid/target/csa-0.0.1-SNAPSHOT.jar
 
 [Install]
 WantedBy=multi-user.target 
-Run and enable your service file
+
 
 - [ ] sudo systemctl start valid
 - [ ] systemctl status valid
