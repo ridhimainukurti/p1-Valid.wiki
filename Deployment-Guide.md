@@ -39,9 +39,9 @@ ExecStart=java -jar /home/pi/p1-Valid/target/csa-0.0.1-SNAPSHOT.jar
 WantedBy=multi-user.target 
 
 
-- [ ] sudo systemctl start valid
-- [ ] systemctl status valid
-- [ ] sudo systemctl enable valid
+- [ ] sudo systemctl start p1-Valid
+- [ ] systemctl status p1-Valid
+- [ ] sudo systemctl enable p1-Valid
 
 **Discussion Questions:**
 **Deployment: Every Friday 9pm**
