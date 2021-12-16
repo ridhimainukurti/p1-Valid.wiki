@@ -21,16 +21,17 @@ Pulling Updated Code
 - [ ] sudo git pull
 - [ ] sudo mvn package 
 - [ ] sudo java -jar/home/pi/pi-Valid/target/serving-web-content-0.0.1-SNAPSHOT.jar
-- [ ] cd /etc/nginx/sites-available
-- [ ] sudo ln -s /etc/nginx/sites-available/p1-Valid /etc/nginx/sites-enabled
-- [ ] sudo nginx -t
-- [ ] sudo systemctl restart nginx
 
 Obtaining Domain Name
 - [ ]  [Step by Step Guide](https://docs.google.com/document/d/1iQPwoxwd8PRrY2r5DCgdYgNTDkSYO1_JVrxomzBNeDY/edit?usp=sharing)  
 
 Service File
+- [ ] cd /etc/nginx/sites-available
+- [ ] sudo ln -s /etc/nginx/sites-available/p1-Valid /etc/nginx/sites-enabled
+- [ ] sudo nginx -t
+- [ ] sudo systemctl restart nginx
 - [ ] sudo nano /etc/systemd/system/valid.service
+
 [Unit]
 Description=Java
 After=network.target
@@ -47,6 +48,21 @@ WantedBy=multi-user.target
 - [ ] sudo systemctl start p1-Valid
 - [ ] systemctl status p1-Valid
 - [ ] sudo systemctl enable p1-Valid
+
+NGINX File
+- [ ] sudo nano /etc/nginx/sites-available/p1-Valid
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name nighthawkcodingsociety.com;
+
+    location / {
+        proxy_pass http://localhost:8080;
+    }
+}
+
+- [ ] sudo systemctl status nginx
 
 **Discussion Questions:**
 **Deployment: Every Friday 9pm**
