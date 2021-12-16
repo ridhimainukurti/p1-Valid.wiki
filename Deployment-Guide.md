@@ -26,8 +26,8 @@ Pulling Updated Code
 - [ ] sudo nginx -t
 - [ ] sudo systemctl restart nginx
 
-Freenom (domain name)
-- [ ]  [Step by Step Guide](https://docs.google.com/document/d/1nODveWp0jBzj4ZpFLgWCWTOXzLAHAPUhAQYmZJ4LhyU/edit)  
+Obtaining Domain Name
+- [ ]  [Step by Step Guide](https://docs.google.com/document/d/1iQPwoxwd8PRrY2r5DCgdYgNTDkSYO1_JVrxomzBNeDY/edit?usp=sharing)  
 
 Service File
 - [ ] sudo nano /etc/systemd/system/valid.service
