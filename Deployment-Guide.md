@@ -16,6 +16,11 @@ Creating Web
 - [ ] sudo nano p1-Valid.service
 - [ ] sudo systemctl start p1-Valid
 - [ ] sudo systemctl status p1-Valid
+
+Pulling Updated Code
+- [ ] sudo git pull
+- [ ] sudo mvn package 
+- [ ] sudo java -jar/home/pi/pi-Valid/target/serving-web-content-0.0.1-SNAPSHOT.jar
 - [ ] cd /etc/nginx/sites-available
 - [ ] sudo ln -s /etc/nginx/sites-available/p1-Valid /etc/nginx/sites-enabled
 - [ ] sudo nginx -t
