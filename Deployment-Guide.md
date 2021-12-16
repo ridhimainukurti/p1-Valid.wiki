@@ -55,7 +55,7 @@ NGINX File
 server {
     listen 80;
     listen [::]:80;
-    server_name nighthawkcodingsociety.com;
+    server_name valids.rocks;
 
     location / {
         proxy_pass http://localhost:8080;
