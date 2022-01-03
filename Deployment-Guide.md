@@ -4,32 +4,33 @@ Raspberry Pi - Setting Up Java Web
 **Deployment: Every Friday 9pm**
 **Policy: All work must be pushed by Thursday night, 24 hours  before deployment in order to be in the most updated pull**
 
-# Installing necessary packages:
+# Deployment Guide
+ ## Installing necessary packages:
 - [ ] sudo apt update & sudo apt upgrade
 - [ ] sudo apt install default-jre default-jdk maven
 
-# Cloning repository:
+## Cloning repository:
 - [ ] cd → cd ~ → navigate to home directory
 - [ ] git clone https://github.com/ridhimainukurti/valid.git
 - [ ] cd p1-Valid
 - [ ] sudo mvn spring-boot:run
 - [ ] Testing the localhost browser:localhost:8080
 
-# Creating Web
+## Creating Web
 - [ ] cd /etc/systemd/system/
 - [ ] sudo nano p1-Valid.service
 - [ ] sudo systemctl start p1-Valid
 - [ ] sudo systemctl status p1-Valid
 
-# Pulling Updated Code
+## Pulling Updated Code
 - [ ] sudo git pull
 - [ ] sudo mvn package 
 - [ ] sudo java -jar/home/pi/pi-Valid/target/serving-web-content-0.0.1-SNAPSHOT.jar
 
-# Obtaining Domain Name
+## Obtaining Domain Name
 - [ ]  [Step by Step Guide](https://docs.google.com/document/d/1iQPwoxwd8PRrY2r5DCgdYgNTDkSYO1_JVrxomzBNeDY/edit?usp=sharing)  
 
-# Service File
+## Service File
 - [ ] cd /etc/nginx/sites-available
 - [ ] sudo ln -s /etc/nginx/sites-available/p1-Valid /etc/nginx/sites-enabled
 - [ ] sudo nginx -t
