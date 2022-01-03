@@ -73,3 +73,5 @@ server {
 # [Nginx running status](https://docs.google.com/document/d/1nXd7m8fAy-4cD54NTOrquUtCxx-63Auxtq0l2gP_tLg/edit)
 
 # [Service Config](https://docs.google.com/document/d/1RbWeXaezjsGUvCkCHol9NRSxe7pB7SQd0DIPOGiKyfY/edit)
+
+# [Port Forwarding Setting](https://docs.google.com/document/d/1ByeMHxUk8mbCJmzY6ohIreDKWV-0IOJGAaJpU1WV_oI/edit?usp=sharing)
