@@ -1,5 +1,9 @@
 Raspberry Pi - Setting Up Java Web
 
+**Discussion Questions:**
+**Deployment: Every Friday 9pm**
+**Policy: All work must be pushed by Thursday night, 24 hours  before deployment in order to be in the most updated pull**
+
 Installing necessary packages:
 - [ ] sudo apt update & sudo apt upgrade
 - [ ] sudo apt install default-jre default-jdk maven
@@ -64,9 +68,7 @@ server {
 
 - [ ] sudo systemctl status nginx
 
-**Discussion Questions:**
-**Deployment: Every Friday 9pm**
-**Policy: All work must be pushed by Thursday night, 24 hours  before deployment in order to be in the most updated pull**
 
 # NGINX Config
-*[Nginx running status](https://docs.google.com/document/d/1nXd7m8fAy-4cD54NTOrquUtCxx-63Auxtq0l2gP_tLg/edit)
+* [Nginx running status](https://docs.google.com/document/d/1nXd7m8fAy-4cD54NTOrquUtCxx-63Auxtq0l2gP_tLg/edit)
+* [Service Config](https://docs.google.com/document/d/1RbWeXaezjsGUvCkCHol9NRSxe7pB7SQd0DIPOGiKyfY/edit)
