@@ -67,3 +67,6 @@ server {
 **Discussion Questions:**
 **Deployment: Every Friday 9pm**
 **Policy: All work must be pushed by Thursday night, 24 hours  before deployment in order to be in the most updated pull**
+
+# NGINX Config
+*[Nginx running status](https://docs.google.com/document/d/1nXd7m8fAy-4cD54NTOrquUtCxx-63Auxtq0l2gP_tLg/edit)
