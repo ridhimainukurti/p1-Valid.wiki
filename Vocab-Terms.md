@@ -198,8 +198,28 @@ public class Main {
     this.x = x;
   }
 ```
-* main method, tester methods - Sarah
-* Inheritance, extends - Sarah
+*** main method, tester methods**
+     - The main method is the entry point that runs in order from top to bottom
+     - Depending on the context, there’s lots of different definitions of a tester method
+          - A tester method is a method that starts with @Test and tests to see if the other methods of the class create desired outcomes
+          - A tester class contains the main function from where the program starts running
+     - Code: [link](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/java/com/nighthawk/csa/Main.java)
+
+* **Inheritance, extends**
+     - Inheritance is when there are classes that share the properties of another class
+     - The “extends” keyword is used to create a subclass. All subclasses share variables and methods of the superclass class. 
+     - Uses the @Override keyword
+```
+public class A {
+// this is the superclass
+}
+
+public class B extends A {
+// this is the subclass
+}
+```
+     - code: [link](public interface UserJpaRepository extends JpaRepository<User, Long> {)
+
 * **Subclass constructor, super Keyword**
      - super calls to the parent class constructor (super within child class calls to parent class) 
      - Code: [Project](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/java/com/nighthawk/csa/data/DataOps/genericDataModel/Animal.java#L20)
@@ -221,7 +241,15 @@ class DisplayOverloading
     }
 }
 ``` 
-* Overriding a method, same signature of a method - Sarah
+* **Overriding a method, same signature of a method**
+     - The opposite of overloading
+     - Overriding is when the method will have the same parameters, but the implementations are different
+```
+@Override
+  public double Area() {
+    return sideOne * sideTwo; // from the constructor length is sideOne and width is sideTwo
+  }
+```
 * **Abstract Class, Abstract Method**
      - can't be instantiated but can be subclassed (or extended to a subclass). There is no implementation within the class just the method signature.
      - Code: [Project](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/java/com/nighthawk/csa/data/DataOps/genericDataModel/Generics.java)
@@ -234,7 +262,13 @@ abstract class Animal {
   }
 }
 ``` 
-* Object superclass methods: toString(), compare(), clone() - Sarah
+* **Object superclass methods: toString(), compare(), clone()**
+     - The object class is the superclass of all other classes in java, and is part of the built in java.land package. 
+     - All classes will inherit from Object if a parent class isn’t specified. Object has the following build in methods:
+          - toString() converts the object into a string (it’s commonly overridden to be more helpful)
+          - The compare(object1, object 2) method takes you objects. It returns 0 if they’re equal, -1 if object 2 is larger than object 1 and -1 if object 1 is larger than object 2
+          - clone() creates an exact copy of an object with the same fields and contents. 
+
 * Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 * Polymorphism: any of overloading, overriding, late binding
 
