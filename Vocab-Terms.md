@@ -11,7 +11,7 @@
 * _Comparing Numbers:_ When comparing integer values in java, we use the equals() method or == (equals operator). The equals() method checks the integer values only and if it is primitive or non-primitive. The == operator checks reference equality of two integer objects. 
 ```
 import java.util.Scanner;
-public class Exercise32 {
+public class VocabEx {
  public static void main( String args[] )    
     {
         // create Scanner to obtain input from command window       
