@@ -209,7 +209,8 @@ public class Main {
      - Inheritance is when there are classes that share the properties of another class
      - The “extends” keyword is used to create a subclass. All subclasses share variables and methods of the superclass class. 
      - Uses the @Override keyword
-     - code: [link](public interface UserJpaRepository extends JpaRepository<User, Long> {)
+
+     - code: [link](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/java/com/nighthawk/csa/data/SQL/UserJpaRepository.java)
 ```
 public class A {
 // this is the superclass
