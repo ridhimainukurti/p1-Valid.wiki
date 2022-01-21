@@ -100,10 +100,15 @@ code
       - A class is an object constructor, thus why practically everything in Java is associated with classes as it is an object-oriented language 
       - Classes must be given a name 
       - Classes can be declared as public, private, or neither which can affect which classes can be accessed outside/inside the class
-      - Code:
+      - Code: [FRQ 6](https://replit.com/@avabrooks/APCSA-FRQs#com/Payroll.java)
       - Code Example: 
 ```
-code
+public class Main {
+    public static void main(String[] args) {
+        SpringApplication.run(Main.class, args);
+    }
+
+}
 ```
       
 * Constructor, describe why there is no return - avaheartstap 
