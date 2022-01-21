@@ -124,7 +124,7 @@ public class Main {
 
 * **Constructor, describe why there is no return**
      - The purpose of the constructor is to initialize new objects before they are used, thus there is no return
-     - Code: 
+     - Code: [FRQ 5](https://replit.com/@avabrooks/APCSA-FRQs#com/Invitation.java)
      - Code Example: 
       
 ```
@@ -139,7 +139,7 @@ public class Dinner {
 * **Accessor methods, relationship to getter**
      - Accessor methods allow a way to get the values of each instance variable from outside the class 
      - Sometimes labeled as GetValue()
-     - Code: FRQ 5](https://replit.com/@avabrooks/APCSA-FRQs#com/Invitation.java)
+     - Code: [FRQ 5](https://replit.com/@avabrooks/APCSA-FRQs#com/Invitation.java)
      - Code Example: 
 ``` 
 public String getHostName(){
