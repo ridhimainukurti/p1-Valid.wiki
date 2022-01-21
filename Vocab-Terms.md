@@ -113,7 +113,7 @@ public class Main {
 ```
 
 * **Constructor, describe why there is no return**
-     - nThe purpose of the constructor is to initialize new objects before they are used, thus there is no return
+     - The purpose of the constructor is to initialize new objects before they are used, thus there is no return
      - Code: 
      - Code Example: 
       
@@ -126,7 +126,16 @@ public class Dinner {
     private String finalString;
 }
 ``` 
-* Accessor methods, relationship to getter - avaheartstap 
+* Accessor methods, relationship to getter
+      - Accessor methods allow a way to get the values of each instance variable from outside the class
+      - Sometimes labeled at GetValue()
+      - Code: [FRQ 5](https://replit.com/@avabrooks/APCSA-FRQs#com/Invitation.java)
+      - Code Example: 
+``` 
+public String getHostName(){
+  return hostName;
+}
+``` 
 * Mutator methods, relationship to setter, describe void return type
  * Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 * Static variables, Class variables (Ridhima) 
