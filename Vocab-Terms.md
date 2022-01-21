@@ -146,18 +146,18 @@ public String getHostName(){
   return hostName;
 }
 ``` 
-* Mutator methods, relationship to setter, describe void return type
- * Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
+* Mutator methods, relationship to setter, describe void return type - Sarah
+ * Big O notation (Hash map, Binary Search, Single loop, Nested Loop) - Sarah
 * Static variables, Class variables (Ridhima) 
 * Static methods, Class methods (Ridhima)
 * this Keyword (Ridhima)
-* main method, tester methods 
-* Inheritance, extends
+* main method, tester methods - Sarah
+* Inheritance, extends - Sarah
 * Subclass constructor, super Keyword (Ridhima)
 * Overloading a method, same name different parameters (Ridhima) 
-* Overriding a method, same signature of a method
+* Overriding a method, same signature of a method - Sarah
 * Abstract Class, Abstract Method (Ridhima) 
-* Object superclass methods: toString(), compare(), clone()
+* Object superclass methods: toString(), compare(), clone() - Sarah
 * Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 * Polymorphism: any of overloading, overriding, late binding
 
