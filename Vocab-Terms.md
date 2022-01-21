@@ -111,11 +111,12 @@ public class Main {
 
 }
 ```
+
+* **Constructor, describe why there is no return**
+     - nThe purpose of the constructor is to initialize new objects before they are used, thus there is no return
+     - Code: 
+     - Code Example: 
       
-* Constructor, describe why there is no return
-      - The purpose of the constructor is to initialize new objects before they are used, thus there is no return
-      - Code: 
-      - Code Example: 
 ```
 public class Dinner {
     private boolean rsvp;
