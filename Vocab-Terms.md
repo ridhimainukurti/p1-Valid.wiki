@@ -19,15 +19,15 @@
 * Constructor, describe why there is no return
 * Accessor methods, relationship to getter
 * Mutator methods, relationship to setter, describe void return type
-* Static variables, Class variables
-* Static methods, Class methods
-* this Keyword
-* main method, tester methods
+* Static variables, Class variables (Ridhima) 
+* Static methods, Class methods (Ridhima)
+* this Keyword (Ridhima)
+* main method, tester methods 
 * Inheritance, extends
-* Subclass constructor, super Keyword
-* Overloading a method, same name different parameters
+* Subclass constructor, super Keyword (Ridhima)
+* Overloading a method, same name different parameters (Ridhima) 
 * Overriding a method, same signature of a method
-* Abstract Class, Abstract Method
+* Abstract Class, Abstract Method (Ridhima) 
 * Object superclass methods: toString(), compare(), clone()
 * Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 * Polymorphism: any of overloading, overriding, late binding
