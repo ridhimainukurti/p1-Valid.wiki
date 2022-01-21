@@ -198,7 +198,8 @@ public class Main {
     this.x = x;
   }
 ```
-*** main method, tester methods**
+
+* ** main method, tester methods**
      - The main method is the entry point that runs in order from top to bottom
      - Depending on the context, there’s lots of different definitions of a tester method
           - A tester method is a method that starts with @Test and tests to see if the other methods of the class create desired outcomes
