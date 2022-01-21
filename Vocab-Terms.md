@@ -99,6 +99,8 @@ code
 
 * **Creating a Class, describe Naming Conventions**
      - A class is an object constructor, thus why practically everything in Java is associated with classes as it is an object-oriented language 
+     - Classes must be given a name
+     - Classes can be declared as public, private, or neither, which can affect which classes can be used/accessed outside/inside the class
      - Code: [FRQ 6](https://replit.com/@avabrooks/APCSA-FRQs#com/Payroll.java)
      - Code Example: 
 ```
