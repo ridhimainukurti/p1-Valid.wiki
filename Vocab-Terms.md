@@ -161,15 +161,33 @@ public class StaticVariableDemo {
 }
 ``` 
 * **Static methods, Class methods**
+     - methods that can be called without having to create an object of the class. Instead they reference directly to the class name.  
+     - Code: [FRQ 5](https://replit.com/@MistyLavender/Natasha-FRQs#PasswordGenerator.java)
+     - Code Example: 
+```
+public static void geek(String name)
+{
+ // code to be executed....
+}
+```
+* **this Keyword**
+     - refers to the current object or constructor within a class   
+     - Code Example: 
+```
+public class Main {
+  int x;
 
-* this Keyword (Ridhima)
+  public Main(int x) {
+    this.x = x;
+  }
+```
 * main method, tester methods - Sarah
 * Inheritance, extends - Sarah
 * **Subclass constructor, super Keyword**
      - super calls to the parent class constructor (super within child class calls to parent class) 
      - Code: [Project](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/java/com/nighthawk/csa/data/DataOps/genericDataModel/Animal.java#L20)
 
-* ** Overloading a method, same name different parameters**
+* **Overloading a method, same name different parameters**
      - having one method from a class with the same name that has different argument lists (different parameters passed)  
      - Code: [FRQ 5](https://replit.com/@MistyLavender/Natasha-FRQs#PasswordGenerator.java)
      - Code Example: 
@@ -187,7 +205,18 @@ class DisplayOverloading
 }
 ``` 
 * Overriding a method, same signature of a method - Sarah
-* Abstract Class, Abstract Method (Ridhima) 
+* **Abstract Class, Abstract Method**
+     - can't be instantiated but can be subclassed (or extended to a subclass). There is no implementation within the class just the method signature.
+     - Code: [Project](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/java/com/nighthawk/csa/data/DataOps/genericDataModel/Generics.java)
+     - Code Example: 
+``` 
+abstract class Animal {
+  public abstract void animalSound();
+  public void sleep() {
+    System.out.println("Zzz");
+  }
+}
+``` 
 * Object superclass methods: toString(), compare(), clone() - Sarah
 * Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 * Polymorphism: any of overloading, overriding, late binding
