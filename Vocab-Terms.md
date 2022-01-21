@@ -148,13 +148,44 @@ public String getHostName(){
 ``` 
 * Mutator methods, relationship to setter, describe void return type - Sarah
  * Big O notation (Hash map, Binary Search, Single loop, Nested Loop) - Sarah
-* Static variables, Class variables (Ridhima) 
-* Static methods, Class methods (Ridhima)
+* **Static variables, Class variables**
+     - static variable synonymously known as class variables are values that will be consistent for all objects within the class. They belong to the class not a particular instance.  
+     - Code: [FRQ 5](https://replit.com/@MistyLavender/Natasha-FRQs#PasswordGenerator.java)
+     - Code Example: 
+``` 
+public class StaticVariableDemo {  
+    public static int i;
+    public static int j = 20;
+
+    public StaticVariableDemo() {}
+}
+``` 
+* **Static methods, Class methods**
+
 * this Keyword (Ridhima)
 * main method, tester methods - Sarah
 * Inheritance, extends - Sarah
-* Subclass constructor, super Keyword (Ridhima)
-* Overloading a method, same name different parameters (Ridhima) 
+* **Subclass constructor, super Keyword**
+     - super calls to the parent class constructor (super within child class calls to parent class) 
+     - Code: [Project](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/java/com/nighthawk/csa/data/DataOps/genericDataModel/Animal.java#L20)
+
+* ** Overloading a method, same name different parameters**
+     - having one method from a class with the same name that has different argument lists (different parameters passed)  
+     - Code: [FRQ 5](https://replit.com/@MistyLavender/Natasha-FRQs#PasswordGenerator.java)
+     - Code Example: 
+``` 
+class DisplayOverloading
+{
+    public void disp(char c)
+    {
+         System.out.println(c);
+    }
+    public void disp(char c, int num)  
+    {
+         System.out.println(c + " "+num);
+    }
+}
+``` 
 * Overriding a method, same signature of a method - Sarah
 * Abstract Class, Abstract Method (Ridhima) 
 * Object superclass methods: toString(), compare(), clone() - Sarah
