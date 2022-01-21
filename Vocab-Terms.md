@@ -22,7 +22,8 @@
             if(word.lastIndexOf("ing") == word.length() - 3){
                 System.out.println(word);
             }
-        }```
+        }
+```
 
 * while loop versus do while loop - avaheartstap 
 * nested loops - avaheartstap 
