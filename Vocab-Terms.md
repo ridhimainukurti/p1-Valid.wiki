@@ -4,7 +4,7 @@
 * Wrapper Classes, why wrap int, double
 * Concatenation, rules on mixed type Concatenation
 * Math class, specifically Random usage
-* _Compound Boolean Expression: _used to check multiple values in a single statement and resolved to a single true or false
+* _Compound Boolean Expression:_ used to check multiple values in a single statement and resolved to a single true or false
 * _Truth Tables:_ used to determine if a prepositional expression is true or false for all input values that are logically void.
 * _De Morgan's Law:_ states the following: !(A & B) = !A | !B   
 !(A | B) = !A & !B    
