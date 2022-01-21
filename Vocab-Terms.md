@@ -14,11 +14,11 @@
 * for loop, enhanced for loop - avaheartstap 
 * while loop versus do while loop - avaheartstap 
 * nested loops - avaheartstap 
-* Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 * Creating a Class, describe Naming Conventions - avaheartstap 
 * Constructor, describe why there is no return - avaheartstap 
 * Accessor methods, relationship to getter - avaheartstap 
 * Mutator methods, relationship to setter, describe void return type
+ * Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 * Static variables, Class variables (Ridhima) 
 * Static methods, Class methods (Ridhima)
 * this Keyword (Ridhima)
