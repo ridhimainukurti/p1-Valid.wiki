@@ -26,9 +26,20 @@ for(String word : words){
      }
   }
 ```
-* while loop versus do while loop - avaheartstap 
+* **while loop versus do while loop **
     - A while loop repeats a certain set of commands assuming the one condition it is based upon is true
     - A do while loop the condition that is checked comes after the set of commands, thus the iteration occurs at least once
+    - Code: [FRQ6 Question 2](https://replit.com/@avabrooks/APCSA-FRQs#com/Payroll.java)
+    - Code Example: 
+```
+for (int i = 1; i < itemsSold.length ; i++){
+      sumOfItemsSold += itemsSold[i];
+      if(itemsSold[i] > highest)
+      highest = itemsSold[i];
+      if(itemsSold[i] < lowest )
+        lowest = itemsSold[i];
+      }
+```
 * nested loops - avaheartstap 
 * Creating a Class, describe Naming Conventions - avaheartstap 
 * Constructor, describe why there is no return - avaheartstap 
