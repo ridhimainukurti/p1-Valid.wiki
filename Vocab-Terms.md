@@ -6,6 +6,7 @@
 * Math class, specifically Random usage
 * _Compound Boolean Expression:_ used to check multiple values in a single statement and resolved to a single true or false
 * _Truth Tables:_ used to determine if a prepositional expression is true or false for all input values that are logically void.
+![](https://media.cheggcdn.com/media%2Faa5%2Faa5e6153-e95a-467f-92a3-fea0da212e28%2Fphp3ym5R3.png)
 * _De Morgan's Law:_ states the following: !(A & B) = !A | !B   
 !(A | B) = !A & !B!
 ![](https://runestone.academy/ns/books/published//csjava/_images/demorgan.png)
