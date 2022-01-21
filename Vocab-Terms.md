@@ -4,13 +4,13 @@
 * Wrapper Classes, why wrap int, double
 * Concatenation, rules on mixed type Concatenation
 * Math class, specifically Random usage
-* **Compound Boolean Expression:** used to check multiple values in a single statement and resolved to a single true or false
+* _Compound Boolean Expression: _used to check multiple values in a single statement and resolved to a single true or false
 * _Truth Tables:_ used to determine if a prepositional expression is true or false for all input values that are logically void.
-* De Morgan's Law: states the following: !(A & B) = !A | !B   
+* _De Morgan's Law:_ states the following: !(A & B) = !A | !B   
 !(A | B) = !A & !B    
-* Comparing Numbers: When comparing integer values in java, we use the equals() method or == (equals operator). The equals() method checks the integer values only and if it is primitive or non-primitive. The == operator checks reference equality of two integer objects. 
-* Comparing Strings: If you want to test if two strings have the same value, you should use Objects.equals(). It checks for null before calling .equals() so you don't have to 
-* Comparing Objects: In Java, the == operator compares that two references are identical or not. Whereas the equals() method compares two objects. Objects are equal when they have the same state (usually comparing variables). Objects are identical when they share the class identity.
+* _Comparing Numbers:_ When comparing integer values in java, we use the equals() method or == (equals operator). The equals() method checks the integer values only and if it is primitive or non-primitive. The == operator checks reference equality of two integer objects. 
+* _Comparing Strings:_ If you want to test if two strings have the same value, you should use Objects.equals(). It checks for null before calling .equals() so you don't have to 
+* _Comparing Objects:_ In Java, the == operator compares that two references are identical or not. Whereas the equals() method compares two objects. Objects are equal when they have the same state (usually comparing variables). Objects are identical when they share the class identity.
 * for loop, enhanced for loop
 * while loop versus do while loop
 * nested loops
