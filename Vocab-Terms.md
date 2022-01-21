@@ -209,6 +209,7 @@ public class Main {
      - Inheritance is when there are classes that share the properties of another class
      - The “extends” keyword is used to create a subclass. All subclasses share variables and methods of the superclass class. 
      - Uses the @Override keyword
+     - code: [link](public interface UserJpaRepository extends JpaRepository<User, Long> {)
 ```
 public class A {
 // this is the superclass
@@ -218,7 +219,6 @@ public class B extends A {
 // this is the subclass
 }
 ```
-     - code: [link](public interface UserJpaRepository extends JpaRepository<User, Long> {)
 
 * **Subclass constructor, super Keyword**
      - super calls to the parent class constructor (super within child class calls to parent class) 
@@ -241,6 +241,7 @@ class DisplayOverloading
     }
 }
 ``` 
+
 * **Overriding a method, same signature of a method**
      - The opposite of overloading
      - Overriding is when the method will have the same parameters, but the implementations are different
@@ -250,6 +251,7 @@ class DisplayOverloading
     return sideOne * sideTwo; // from the constructor length is sideOne and width is sideTwo
   }
 ```
+
 * **Abstract Class, Abstract Method**
      - can't be instantiated but can be subclassed (or extended to a subclass). There is no implementation within the class just the method signature.
      - Code: [Project](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/java/com/nighthawk/csa/data/DataOps/genericDataModel/Generics.java)
@@ -262,6 +264,7 @@ abstract class Animal {
   }
 }
 ``` 
+
 * **Object superclass methods: toString(), compare(), clone()**
      - The object class is the superclass of all other classes in java, and is part of the built in java.land package. 
      - All classes will inherit from Object if a parent class isn’t specified. Object has the following build in methods:
