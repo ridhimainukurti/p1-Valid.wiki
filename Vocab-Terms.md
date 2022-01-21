@@ -15,8 +15,14 @@
 * **for loop, enhanced for loop**
    - for loops run a condition until the condition is no longer true 
    - an enhanced for loop iterates through an array or an arraylist
-      - format: `for(dataType item : array) {
-}`
+      - format: `for(dataType item : array) {command}`
+   - Code: [FRQ6](https://replit.com/@ridhimainukurti/Unit6Frqnew#Main.java)
+      - `for(String word : words){
+            //lastIndexOf method allows to search for strings in array that have the last 3 letters as "ing" to be printed
+            if(word.lastIndexOf("ing") == word.length() - 3){
+                System.out.println(word);
+            }
+        }`
 
 * while loop versus do while loop - avaheartstap 
 * nested loops - avaheartstap 
