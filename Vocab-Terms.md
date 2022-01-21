@@ -4,8 +4,8 @@
 * Wrapper Classes, why wrap int, double
 * Concatenation, rules on mixed type Concatenation
 * Math class, specifically Random usage
-* Compound Boolean Expression: used to check multiple values in a single statement and resolved to a single true or false
-* Truth Tables: used to determine if a prepositional expression is true or false for all input values that are logically void.
+* **Compound Boolean Expression:** used to check multiple values in a single statement and resolved to a single true or false
+* ******Truth Tables:****** used to determine if a prepositional expression is true or false for all input values that are logically void.
 * De Morgan's Law: states the following: !(A & B) = !A | !B   
 !(A | B) = !A & !B    
 * Comparing Numbers: When comparing integer values in java, we use the equals() method or == (equals operator). The equals() method checks the integer values only and if it is primitive or non-primitive. The == operator checks reference equality of two integer objects. 
