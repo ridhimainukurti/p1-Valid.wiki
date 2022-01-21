@@ -156,11 +156,15 @@ public String getHostName(){
   return hostName;
 }
 ``` 
- * Big O notation (Hash map, Binary Search, Single loop, Nested Loop) - Sarah
-- Accessor methods allow a way to get the values of each instance variable from outside the class 
-     - Sometimes labeled as GetValue()
-     - Code: [FRQ 5](https://replit.com/@avabrooks/APCSA-FRQs#com/Invitation.java)
-     - Code Example: 
+ * **Big O notation (Hash map, Binary Search, Single loop, Nested Loop)**
+![o notation graph](https://github.com/ridhimainukurti/p1-Valid/blob/99c31c82e94bcb9e5952c8a80e7e2a5374eb0793/src/main/resources/static/images/oNotation.PNG)
+     - Big O notation helps organize the efficiency of sorting algorithms. O(n) means that the time it takes for the algorithm to execute will increase proportionally to the size of the dataset. When the number is lower, it means the algorithm is more efficient (especially with larger datasets). When the number is higher, it means that it will slow as the data gets larger, and that the algorithm shouldn’t be used when you know there’s going to be lots of data
+     - Hashmaps store data in key/value pairs. It’s an object that can be imported. Notation: O(1)
+     - Binary Search. In a sorted list, divide the search interval in half until the value is found. Notation: O(log n)
+     - Single Loop. This is essentially a for or a while loop. These run a finite (n) number of times, so they’re O(n)
+     - Nested Loop. Since this is a loop within a loop, it’s O(n^2)
+     - Code: [link](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/java/com/nighthawk/csa/data/ValidUserSqlMvcController.java#:~:text=%40GetMapping(%22/hashmap%22),%7D)
+
 * **Static variables, Class variables**
      - static variable synonymously known as class variables are values that will be consistent for all objects within the class. They belong to the class not a particular instance.  
      - Code: [FRQ 5](https://replit.com/@MistyLavender/Natasha-FRQs#PasswordGenerator.java)
