@@ -75,7 +75,7 @@ for(String word : words){
      }
   }
 ```
-* **while loop versus do while loop **
+* **while loop versus do while loop**
     - A while loop repeats a certain set of commands assuming the one condition it is based upon is true
     - A do while loop the condition that is checked comes after the set of commands, thus the iteration occurs at least once
     - Code: [FRQ6 Question 2](https://replit.com/@avabrooks/APCSA-FRQs#com/Payroll.java)
@@ -89,14 +89,14 @@ for (int i = 1; i < itemsSold.length ; i++){
         lowest = itemsSold[i];
       }
 ```
-* ** nested loops **
+* **nested loops**
      - nested loops are loops that are located within another 
      - Code: 
      - Code Example: 
 ```
 code
 ```
-* Creating a Class, describe Naming Conventions
+* **Creating a Class, describe Naming Conventions**
       - A class is an object constructor, thus why practically everything in Java is associated with classes as it is an object-oriented language 
       - Classes must be given a name 
       - Classes can be declared as public, private, or neither which can affect which classes can be accessed outside/inside the class
