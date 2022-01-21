@@ -112,7 +112,19 @@ public class Main {
 }
 ```
       
-* Constructor, describe why there is no return - avaheartstap 
+* Constructor, describe why there is no return
+      - The purpose of the constructor is to initialize new objects before they are used, thus there is no return
+      - Code: 
+      - Code Example: 
+```
+public class Dinner {
+    private boolean rsvp;
+    private int selection;
+    private String option1;
+    private String option2;
+    private String finalString;
+}
+``` 
 * Accessor methods, relationship to getter - avaheartstap 
 * Mutator methods, relationship to setter, describe void return type
  * Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
