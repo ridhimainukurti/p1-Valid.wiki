@@ -17,6 +17,7 @@
    - an enhanced for loop iterates through an array or an arraylist
       - format: `for(dataType item : array) {command}`
    - Code: [FRQ6](https://replit.com/@ridhimainukurti/Unit6Frqnew#Main.java)
+   - Code Example: 
 ```
 for(String word : words){
    //lastIndexOf method allows to search for strings in array that have the last 3 letters as "ing" to be printed
@@ -25,8 +26,9 @@ for(String word : words){
      }
   }
 ```
-
 * while loop versus do while loop - avaheartstap 
+    - A while loop repeats a certain set of commands assuming the one condition it is based upon is true
+    - A do while loop the condition that is checked comes after the set of commands, thus the iteration occurs at least once
 * nested loops - avaheartstap 
 * Creating a Class, describe Naming Conventions - avaheartstap 
 * Constructor, describe why there is no return - avaheartstap 
