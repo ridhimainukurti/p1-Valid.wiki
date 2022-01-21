@@ -1,10 +1,44 @@
 **List of tech terms required to show FRQ year-to-date competency**
-* Casting, specifically for Division
-* Casting, specifically for Truncating or Rounding
+* **Casting, specifically for Division**
+     - Casting lets you change variables into different types
+     - When dividing, you need to cast one of the variables into a double for it to return a double
+```
+int currResidents = 50;
+int floorTotal = 56;
+
+double average = (double)floorTotal / currResidents;
+```
+
+* **Casting, specifically for Truncating or Rounding**
+     - Casting lets you change variables into different types
+     - To truncate to the nearest decimal, change the result to an integer using (int)
+```
+double doubleVal = 7.4;
+
+// Our 'intVal' variable is now '7'
+int intVal = (int)doubleVal;
+```
+
 * Wrapper Classes, why wrap int, double
+     - A wrapper is a built-in object type that exists for every built-in object type. These allow you to specify the specific object type that you’ll be working with. 
+     - You need to wrap classes because when doing math operations with integers and doubles, it will round/truncate or be accurate depending on what type of object is passed in
+
 * Concatenation, rules on mixed type Concatenation
+     - In java, you can concatenate strings with the “+” or using String.concat
+     - The concat() method only accepts strings, while the “+” operator converts any given arguments to strings using the built in toString() method
+
 * Math class, specifically Random usage
+     - The java math class allows you to perform lots of math tasks on numbers
+     - Random allows you to generate random numbers.
+`int randomNum = (int)(Math.random() * 101);  // generates a random number between 0 and 100`
+
 * _Compound Boolean Expression:_ used to check multiple values in a single statement and resolved to a single true or false
+     - Compound boolean expressions allow you to join multiple expressions using the And(&&), Or(||) and Not(!) Operators
+     - And returns True if both values are true
+     - Or returns True if one of the values are true
+     - Not returns True if the value is False
+     - Compound boolean expressions can be evaluated using truth tables
+
 * _Truth Tables:_ used to determine if a prepositional expression is true or false for all input values that are logically void.
 ![](https://media.cheggcdn.com/media%2Faa5%2Faa5e6153-e95a-467f-92a3-fea0da212e28%2Fphp3ym5R3.png)
 * _De Morgan's Law:_ states the following: !(A & B) = !A | !B   
@@ -275,8 +309,24 @@ abstract class Animal {
           - clone() creates an exact copy of an object with the same fields and contents. 
 
 * Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
+     - In Dynamic binding compiler doesn’t decide the method to be called. Another example is dynamic binding
+     - In the given examples, the superclass is set as the object type when initializing the subclass.
+
 * Polymorphism: any of overloading, overriding, late binding
+     - Polymorphism means when the same object can take multiple forms
+     - Overloading is when the parameters are different but the methods for the subclass and superclass do the same thing. 
+     - Overriding is when the same method can be used across multiple objects with different actions
+     - Dynamic, also known as late binding is when the proper method implementation is chosen when the program is running instead of when the program is being compiled
+
 
 **List of tech terms required to show PBL year-to-date competency**
 * Web API, REST, FETCH, Async, Request, Response
+     - A web api is an API that can be accessed using the HTTP Protocol
+     - REST api is an API that conforms to the architecture of RESTful services. They follow the following architecture:
+          - GET to retrieve a record
+          - POST to create one
+          - PUT to update a record
+          - DELETE to request to delete one
+
 * CRUD
+     - CRUD operations are the four functions that are needed to implement a storage application (in our case a database): Create, Read, Update, and Delete
