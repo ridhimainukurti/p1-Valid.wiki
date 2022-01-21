@@ -91,10 +91,20 @@ for (int i = 1; i < itemsSold.length ; i++){
 ```
 * **nested loops**
      - nested loops are loops that are located within another 
-     - Code: 
+     - Code: [FRQ 6](https://replit.com/@avabrooks/APCSA-FRQs#com/Payroll.java)
      - Code Example: 
 ```
-code
+for (int i = 1; i < itemsSold.length ; i++){
+      sumOfItemsSold += itemsSold[i];
+      if(itemsSold[i] > highest)
+      highest = itemsSold[i];
+      if(itemsSold[i] < lowest )
+        lowest = itemsSold[i];
+      }
+
+    bonusThreshold = (sumOfItemsSold - lowest - highest ) / (itemsSold.length -2.0);
+    return bonusThreshold;
+  }
 ```
 
 * **Creating a Class, describe Naming Conventions**
