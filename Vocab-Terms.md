@@ -8,7 +8,7 @@
 * _Truth Tables:_ used to determine if a prepositional expression is true or false for all input values that are logically void.
 * _De Morgan's Law:_ states the following: !(A & B) = !A | !B   
 !(A | B) = !A & !B!
-[](https://runestone.academy/ns/books/published//csjava/_images/demorgan.png)    
+![](https://runestone.academy/ns/books/published//csjava/_images/demorgan.png)
 * _Comparing Numbers:_ When comparing integer values in java, we use the equals() method or == (equals operator). The equals() method checks the integer values only and if it is primitive or non-primitive. The == operator checks reference equality of two integer objects. 
 ```
 import java.util.Scanner;
