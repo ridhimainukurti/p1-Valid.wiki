@@ -9,6 +9,37 @@
 * _De Morgan's Law:_ states the following: !(A & B) = !A | !B   
 !(A | B) = !A & !B    
 * _Comparing Numbers:_ When comparing integer values in java, we use the equals() method or == (equals operator). The equals() method checks the integer values only and if it is primitive or non-primitive. The == operator checks reference equality of two integer objects. 
+```
+import java.util.Scanner;
+public class Exercise32 {
+ public static void main( String args[] )    
+    {
+        // create Scanner to obtain input from command window       
+        Scanner input = new Scanner(System.in);
+        int number1; // first number to compare       
+        int number2; // second number to compare  
+      
+        System.out.print( "Input first integer: " ); // prompt        
+        number1 = input.nextInt(); // read first number from user   
+ 
+        System.out.print( "Input second integer: " ); // prompt        
+        number2 = input.nextInt(); // read second number from user               
+        
+        if ( number1 == number2 )           
+            System.out.printf( "%d == %d\n", number1, number2 );  
+        if ( number1 != number2 )          
+            System.out.printf( "%d != %d\n", number1, number2 );  
+        if ( number1 < number2 )          
+            System.out.printf( "%d < %d\n", number1, number2 );  
+        if ( number1 > number2 )          
+            System.out.printf( "%d > %d\n", number1, number2 );  
+        if ( number1 <= number2 )          
+            System.out.printf( "%d <= %d\n", number1, number2 );  
+        if ( number1 >= number2 )          
+            System.out.printf( "%d >= %d\n", number1, number2 );  
+    }
+  }
+```
 * _Comparing Strings:_ If you want to test if two strings have the same value, you should use the == method. It checks for null before calling .equals() so you don't have to 
    - Code Example: 
 ```
