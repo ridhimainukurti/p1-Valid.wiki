@@ -9,7 +9,7 @@
 * _De Morgan's Law:_ states the following: !(A & B) = !A | !B   
 !(A | B) = !A & !B    
 * _Comparing Numbers:_ When comparing integer values in java, we use the equals() method or == (equals operator). The equals() method checks the integer values only and if it is primitive or non-primitive. The == operator checks reference equality of two integer objects. 
-* _Comparing Strings:_ If you want to test if two strings have the same value, you should use Objects.equals(). It checks for null before calling .equals() so you don't have to 
+* _Comparing Strings:_ If you want to test if two strings have the same value, you should use the == method. It checks for null before calling .equals() so you don't have to 
    - Code Example: 
 ```
 public class CompareStrings {
