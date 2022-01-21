@@ -10,6 +10,22 @@
 !(A | B) = !A & !B    
 * _Comparing Numbers:_ When comparing integer values in java, we use the equals() method or == (equals operator). The equals() method checks the integer values only and if it is primitive or non-primitive. The == operator checks reference equality of two integer objects. 
 * _Comparing Strings:_ If you want to test if two strings have the same value, you should use Objects.equals(). It checks for null before calling .equals() so you don't have to 
+   - Code Example: 
+```
+public class CompareStrings {
+
+    public static void main(String[] args) {
+
+        String style = "Bold";
+        String style2 = "Bold";
+
+        if(style == style2)
+            System.out.println("Equal");
+        else
+            System.out.println("Not Equal");
+    }
+}
+```
 * _Comparing Objects:_ In Java, the == operator compares that two references are identical or not. Whereas the equals() method compares two objects. Objects are equal when they have the same state (usually comparing variables). Objects are identical when they share the class identity.
 
 * **for loop, enhanced for loop**
