@@ -89,8 +89,23 @@ for (int i = 1; i < itemsSold.length ; i++){
         lowest = itemsSold[i];
       }
 ```
-* nested loops - avaheartstap 
-* Creating a Class, describe Naming Conventions - avaheartstap 
+*** nested loops **
+     - nested loops are loops that are located within another 
+     - Code: 
+     - Code Example: 
+```
+code
+```
+* Creating a Class, describe Naming Conventions
+      - A class is an object constructor, thus why practically everything in Java is associated with classes as it is an object-oriented language 
+      - Classes must be given a name 
+      - Classes can be declared as public, private, or neither which can affect which classes can be accessed outside/inside the class
+      - Code:
+      - Code Example: 
+```
+code
+```
+      
 * Constructor, describe why there is no return - avaheartstap 
 * Accessor methods, relationship to getter - avaheartstap 
 * Mutator methods, relationship to setter, describe void return type
