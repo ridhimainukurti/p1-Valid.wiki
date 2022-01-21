@@ -11,7 +11,13 @@
 * _Comparing Numbers:_ When comparing integer values in java, we use the equals() method or == (equals operator). The equals() method checks the integer values only and if it is primitive or non-primitive. The == operator checks reference equality of two integer objects. 
 * _Comparing Strings:_ If you want to test if two strings have the same value, you should use Objects.equals(). It checks for null before calling .equals() so you don't have to 
 * _Comparing Objects:_ In Java, the == operator compares that two references are identical or not. Whereas the equals() method compares two objects. Objects are equal when they have the same state (usually comparing variables). Objects are identical when they share the class identity.
-* for loop, enhanced for loop - avaheartstap 
+
+* **for loop, enhanced for loop**
+   - for loops run a condition until the condition is no longer true 
+   - an enhanced for loop iterates through an array or an arraylist
+      - format: `for(dataType item : array) {
+}`
+
 * while loop versus do while loop - avaheartstap 
 * nested loops - avaheartstap 
 * Creating a Class, describe Naming Conventions - avaheartstap 
