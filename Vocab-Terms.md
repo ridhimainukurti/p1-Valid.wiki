@@ -126,11 +126,11 @@ public class Dinner {
     private String finalString;
 }
 ``` 
-* Accessor methods, relationship to getter
-      - Accessor methods allow a way to get the values of each instance variable from outside the class
-      - Sometimes labeled at GetValue()
-      - Code: [FRQ 5](https://replit.com/@avabrooks/APCSA-FRQs#com/Invitation.java)
-      - Code Example: 
+* **Accessor methods, relationship to getter**
+     - Accessor methods allow a way to get the values of each instance variable from outside the class 
+     - Sometimes labeled as GetValue()
+     - Code: FRQ 5](https://replit.com/@avabrooks/APCSA-FRQs#com/Invitation.java)
+     - Code Example: 
 ``` 
 public String getHostName(){
   return hostName;
