@@ -89,7 +89,7 @@ for (int i = 1; i < itemsSold.length ; i++){
         lowest = itemsSold[i];
       }
 ```
-*** nested loops **
+* ** nested loops **
      - nested loops are loops that are located within another 
      - Code: 
      - Code Example: 
