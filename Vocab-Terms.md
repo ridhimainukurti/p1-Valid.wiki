@@ -28,7 +28,12 @@ int intVal = (int)doubleVal;
 * **Concatenation, rules on mixed type Concatenation**
      - In java, you can concatenate strings with the “+” or using String.concat. 
      - The concat() method only accepts strings, while the “+” operator converts any given arguments to strings using the built in toString() method
-`String firstName = "Fred"; // String lastName = "Flinstone";`
+
+```
+String firstName = "Fred";
+String lastName = "Flinstone";
+String fullName = firstName + " " + lastName;
+```
 
 * **Math class, specifically Random usage**
      - The java math class allows you to perform lots of math tasks on numbers
@@ -54,7 +59,7 @@ else
 What is printed when the following code executes and x has been set to 3 and y has been set to 9? A: "first case"
 
 * _Truth Tables:_ used to determine if a prepositional expression is true or false for all input values that are logically void, one is yes, zero is no.
-![](http://ntci.on.ca/compsci/java/ch3/106.JPG)
+![](https://www.google.com/url?sa=i&url=http%3A%2F%2Fntci.on.ca%2Fcompsci%2Fjava%2Fch3%2F3_4.html&psig=AOvVaw36K7YTIRdU_kQzzORWewJk&ust=1643128974878000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCODj78rqyvUCFQAAAAAdAAAAABAV)
 * _De Morgan's Law:_ states the following: !(A & B) = !A | !B   
 !(A | B) = !A & !B!
 ![](https://runestone.academy/ns/books/published//csjava/_images/demorgan.png)
