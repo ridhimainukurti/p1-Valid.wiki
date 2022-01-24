@@ -51,9 +51,9 @@ else
 What is printed when the following code executes and x has been set to 3 and y has been set to 9? A: "first case"
 
 * _Truth Tables:_ used to determine if a propositional expression is true or false for all input values that are logically void, one is yes, zero is no.
-![](http://ntci.on.ca/compsci/java/ch3/106.JPG)
 
 ![](http://ntci.on.ca/compsci/java/ch3/106.JPG)
+
 * _De Morgan's Law:_ states the following: !(A & B) = !A | !B   
 !(A | B) = !A & !B!
 ![](https://runestone.academy/ns/books/published//csjava/_images/demorgan.png)
