@@ -192,26 +192,22 @@ public class Dinner {
 }
 ``` 
 * **Accessor methods, relationship to getter**
-          - Accessor methods allow a way to get the values of each instance variable from outside the class 
+     - Accessor methods allow a way to get the values of each instance variable from outside the class 
      - Sometimes labeled as GetValue()
      - Code: [FRQ 5](https://replit.com/@avabrooks/APCSA-FRQs#com/Invitation.java)
           - Code Example: 
 ``` 
-public void setName(String fullName) {
-    name = fullName;
-  }
-``` 
+public String getHostName(){
+  return hostName;
+}
+```  
 * **Mutator methods, relationship to setter, describe void return type**
-- Mutator methods change the values of instance variables by changing the values of instance variables
+      - Mutator methods change the values of instance variables by changing the values of instance variables
      - The setter sets all the variables of an instance of a class. The mutator method allows changes to the variables after the class is initialized with the setter.
      - If a class has no mutator methods, then it’s immutable & void return type means that no value is passed back.
 
      - Code Example: 
-``` 
-public String getHostName(){
-  return hostName;
-}
-``` 
+
  * **Big O notation (Hash map, Binary Search, Single loop, Nested Loop)**
 ![o notation graph](https://github.com/ridhimainukurti/p1-Valid/blob/99c31c82e94bcb9e5952c8a80e7e2a5374eb0793/src/main/resources/static/images/oNotation.PNG)
      - Big O notation helps organize the efficiency of sorting algorithms. O(n) means that the time it takes for the algorithm to execute will increase proportionally to the size of the dataset. When the number is lower, it means the algorithm is more efficient (especially with larger datasets). When the number is higher, it means that it will slow as the data gets larger, and that the algorithm shouldn’t be used when you know there’s going to be lots of data
