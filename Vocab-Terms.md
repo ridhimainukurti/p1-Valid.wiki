@@ -26,8 +26,9 @@ int intVal = (int)doubleVal;
 
 
 * **Concatenation, rules on mixed type Concatenation**
-     - In java, you can concatenate strings with the “+” or using String.concat
+     - In java, you can concatenate strings with the “+” or using String.concat. 
      - The concat() method only accepts strings, while the “+” operator converts any given arguments to strings using the built in toString() method
+`String firstName = "Fred"; // String lastName = "Flinstone";`
 
 * **Math class, specifically Random usage**
      - The java math class allows you to perform lots of math tasks on numbers
