@@ -207,6 +207,11 @@ public String getHostName(){
      - If a class has no mutator methods, then it’s immutable & void return type means that no value is passed back.
 
      - Code Example: 
+```
+public void setName(String fullName) {
+    name = fullName;
+  }
+```
 
  * **Big O notation (Hash map, Binary Search, Single loop, Nested Loop)**
 ![o notation graph](https://github.com/ridhimainukurti/p1-Valid/blob/99c31c82e94bcb9e5952c8a80e7e2a5374eb0793/src/main/resources/static/images/oNotation.PNG)
