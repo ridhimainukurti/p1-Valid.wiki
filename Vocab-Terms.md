@@ -109,7 +109,7 @@ public class CompareStrings {
 * _Comparing Objects:_ In Java, the == operator compares that two references are identical or not. Whereas the equals() method compares two objects. Objects are equal when they have the same state (usually comparing variables). Objects are identical when they share the class identity.
 
 * **for loop, enhanced for loop**
-   - for loops run a condition until the condition is no longer true 
+   - for loops run a statement until the condition is no longer true 
    - an enhanced for loop iterates through an array or an arraylist
       - format: `for(dataType item : array) {command}`
    - Code: [FRQ6](https://replit.com/@ridhimainukurti/Unit6Frqnew#Main.java)
