@@ -192,19 +192,20 @@ public class Dinner {
 }
 ``` 
 * **Accessor methods, relationship to getter**
-     - Mutator methods change the values of instance variables by changing the values of instance variables
-     - The setter sets all the variables of an instance of a class. The mutator method allows changes to the variables after the class is initialized with the setter.
-     - If a class has no mutator methods, then it’s immutable & void return type means that no value is passed back.
-     - Code Example: 
+          - Accessor methods allow a way to get the values of each instance variable from outside the class 
+     - Sometimes labeled as GetValue()
+     - Code: [FRQ 5](https://replit.com/@avabrooks/APCSA-FRQs#com/Invitation.java)
+          - Code Example: 
 ``` 
 public void setName(String fullName) {
     name = fullName;
   }
 ``` 
 * **Mutator methods, relationship to setter, describe void return type**
-     - Accessor methods allow a way to get the values of each instance variable from outside the class 
-     - Sometimes labeled as GetValue()
-     - Code: [FRQ 5](https://replit.com/@avabrooks/APCSA-FRQs#com/Invitation.java)
+- Mutator methods change the values of instance variables by changing the values of instance variables
+     - The setter sets all the variables of an instance of a class. The mutator method allows changes to the variables after the class is initialized with the setter.
+     - If a class has no mutator methods, then it’s immutable & void return type means that no value is passed back.
+
      - Code Example: 
 ``` 
 public String getHostName(){
