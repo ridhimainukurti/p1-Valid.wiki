@@ -327,8 +327,8 @@ abstract class Animal {
           - POST to create one
           - PUT to update a record
           - DELETE to request to delete one
-     - Link to code in PBL: [link](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/java/com/nighthawk/csa/data/ValidUserSqlMvcController.java#:~:text=%40RequestMapping(value%20%3D%20%22/api/user_search,%7D)
+     - Link to code in PBL: [link](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/java/com/nighthawk/csa/data/ValidUserSqlMvcController.java#:~:text=%40RequestMapping(value%20%3D%20%22/api/user_search,%7D) )
 
 * CRUD
      - CRUD operations are the four functions that are needed to implement a storage application (in our case a database): Create, Read, Update, and Delete
-     - Link to code in PBL: [link](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/java/com/nighthawk/csa/data/ValidUserSqlMvcController.java#:~:text=//%20CRUD%20OPERATIONS-,//%20Create,%7D,-//%20CRUD%20OPERATIONS%20END) )
+     - Link to code in PBL: [link](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/java/com/nighthawk/csa/data/ValidUserSqlMvcController.java#:~:text=//%20CRUD%20OPERATIONS-,//%20Create,%7D,-//%20CRUD%20OPERATIONS%20END)
