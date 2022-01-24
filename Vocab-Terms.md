@@ -19,15 +19,15 @@ double doubleVal = 7.4;
 int intVal = (int)doubleVal;
 ```
 
-* Wrapper Classes, why wrap int, double
+* **Wrapper Classes, why wrap int, double**
      - A wrapper is a built-in object type that exists for every built-in object type. These allow you to specify the specific object type that you’ll be working with. 
      - You need to wrap classes because when doing math operations with integers and doubles, it will round/truncate or be accurate depending on what type of object is passed in
 
-* Concatenation, rules on mixed type Concatenation
+* **Concatenation, rules on mixed type Concatenation**
      - In java, you can concatenate strings with the “+” or using String.concat
      - The concat() method only accepts strings, while the “+” operator converts any given arguments to strings using the built in toString() method
 
-* Math class, specifically Random usage
+* **Math class, specifically Random usage**
      - The java math class allows you to perform lots of math tasks on numbers
      - Random allows you to generate random numbers.
 `int randomNum = (int)(Math.random() * 101);  // generates a random number between 0 and 100`
