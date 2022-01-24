@@ -48,6 +48,7 @@ else
    System.out.println("second case");
 }
 ```
+What is printed when the following code executes and x has been set to 3 and y has been set to 9? A: "first case"
 
 * _Truth Tables:_ used to determine if a prepositional expression is true or false for all input values that are logically void.
 ![](https://media.cheggcdn.com/media%2Faa5%2Faa5e6153-e95a-467f-92a3-fea0da212e28%2Fphp3ym5R3.png)
