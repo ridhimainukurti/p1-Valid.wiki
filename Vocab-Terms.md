@@ -23,7 +23,18 @@ int intVal = (int)doubleVal;
      - A wrapper is a built-in object type that exists for every built-in object type. These allow you to specify the specific object type that you’ll be working with.Specify what variable is going to before primitive data types like ____. For lists and arrays, they store only objects. 
  
      - You need to wrap classes because when doing math operations with integers and doubles, it will round/truncate or be accurate depending on what type of object is passed in
-
+```
+public class Main {
+  public static void main(String[] args) {
+    Integer myInt = 5;
+    Double myDouble = 5.99;
+    Character myChar = 'A';
+    System.out.println(myInt);
+    System.out.println(myDouble);
+    System.out.println(myChar);
+  }
+}
+```
 
 * **Concatenation, rules on mixed type Concatenation**
      - In java, you can concatenate strings with the “+” or using String.concat. 
