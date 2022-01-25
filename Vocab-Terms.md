@@ -1,4 +1,4 @@
-**List of tech terms required to show FRQ year-to-date competency**
+**List of tech terms required to show FRQ year-to-date competency** - [QUIZLET](https://quizlet.com/_ay9blo?x=1qqt&i=3uxgv1)
 * **Casting, specifically for Division**
      - Casting lets you change variables into different types
      - When dividing, you need to cast one of the variables into a double for it to return a double
