@@ -333,8 +333,8 @@ abstract class Animal {
 
 * Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
      - In Dynamic binding compiler doesn’t decide the method to be called. Another example is dynamic binding
-     - In the given examples, the superclass is set as the object type when initializing the subclass.
-
+     - In the given examples, the superclass is set as the object type when initializing the subclass. 
+     - ![](https://javaconceptoftheday.com/wp-content/uploads/2014/11/Binding.png)
 * Polymorphism: any of overloading, overriding, late binding
      - Polymorphism means when the same object can take multiple forms
      - Overloading is when the parameters are different but the methods for the subclass and superclass do the same thing. 
