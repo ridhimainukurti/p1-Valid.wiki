@@ -219,9 +219,17 @@ public String getHostName(){
 
      - Code Example: 
 ```
-public void setName(String fullName) {
-    name = fullName;
-  }
+class ExampleTemplate {
+
+    //Instance variable declaration
+    private typeOfVar varName;
+
+    // Mutator (setter) method template
+    public void setVarName(typeOfVar newValue)
+    {
+       varName = newValue;
+    }
+}
 ```
 
  * **Big O notation (Hash map, Binary Search, Single loop, Nested Loop)**
