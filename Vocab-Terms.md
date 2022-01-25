@@ -147,13 +147,13 @@ for(String word : words){
     - Code: [FRQ6 Question 2](https://replit.com/@avabrooks/APCSA-FRQs#com/Payroll.java)
     - Code Example: 
 ```
-for (int i = 1; i < itemsSold.length ; i++){
-      sumOfItemsSold += itemsSold[i];
-      if(itemsSold[i] > highest)
-      highest = itemsSold[i];
-      if(itemsSold[i] < lowest )
-        lowest = itemsSold[i];
-      }
+public static void main(String[] args) {    
+    int i=1;    
+    do{    
+        System.out.println(i);    
+    i++;    
+    }while(i<=10);    
+}    
 ```
 * **nested loops**
      - nested loops are loops that are located within another 
