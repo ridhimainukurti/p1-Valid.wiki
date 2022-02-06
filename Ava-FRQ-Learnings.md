@@ -1,4 +1,3 @@
-# [Link to Ava's FRQs](https://replit.com/@avabrooks/Avas-FRQs#README.md)
 * FRQ 2
     * displaying sequences
     * creating sequences
