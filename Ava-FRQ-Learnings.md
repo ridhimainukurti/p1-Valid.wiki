@@ -31,7 +31,8 @@
 * FRQ7 
     * using setters
     * using getters for indexes 
-    * 
+    * using toArray()
+    * using loops for ArrayLists
 
 * FRQ8 
     * using getters for integers and Strings
