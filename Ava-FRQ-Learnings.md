@@ -35,13 +35,14 @@
     * using loops for ArrayLists
 
 * FRQ8 
-    * using getters for integers and Strings
-    * 
+    * using 2D arrays 
+    * using boolean variables for arrays 
+    * continued use of getter
 * FRQ9
     * using toString() method
     * understanding inheritance
        * extends 
-       * parent class vs. child clas
+       * parent class vs. child class
        * using variables and methods within a parent class 
 
 * FRQ10 
