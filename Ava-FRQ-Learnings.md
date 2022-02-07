@@ -5,16 +5,50 @@
        * inserting segments into sequences
        * removing segments from sequences
        * inserting at a certain index
+`  public String removeSegment(String segment){
+      
+      this.sequence = sequence.replaceFirst(segment, "");
+      return this.sequence;`
 
 * FRQ 3
     * understanding the 'this' keyword 
     * practice with multiple if statements
     * comparing strings
+`public void printFoodSelection() {
+      if (selection == 1) {
+        System.out.println("beef.");
+      }else if (selection == 2) {
+        System.out.println("chicken.");
+      }else if (selection == 3) {
+        System.out.println("pasta.");
+      }else {
+        System.out.println("fish.");
+      }`
+
+`public FRQ3(boolean rsvp, int selection, String option1, String option2){
+      this.rsvp = rsvp;
+      this.selection = selection;
+      this.option1 = option1;
+      this.option2 = option2;
+    }`
 
 * FRQ 4
     * finding repeating sequences within strings 
     * using nested loops
     * comparing integers
+` public String lcp(String str) {   
+        String lrs="";  
+        int n = str.length();  
+        for(int i = 0; i < n; i++){  
+            for(int j = i+1; j < n; j++){  
+                //Checks for the largest common factors in every substring  
+                String x = lcp(str.substring(i,n),str.substring(j,n));  
+                //If the current prefix is greater than previous one   
+                //then it takes the current one as longest repeating sequence  
+                if(x.length() > lrs.length()) lrs=x;    
+            }  
+        }  
+        return lrs;   `
 
 * FRQ 5
     * using random
