@@ -2,11 +2,10 @@
 ## Unit 2
 * Class objectName = new Class() is how to create new object from a class
 * To call a method, we do the object name . the method name and parenthesis for any
-* Like this: object.method("hi);
 * You want to make sure parameters match up with name
 
 ## Unit 3
-* if statements! pretty simple
+* if statements
 * compare integers using <, >, and =
 * compare strings using .equals()
 * else and if else statements are also valid
