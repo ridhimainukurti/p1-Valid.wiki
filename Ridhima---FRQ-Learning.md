@@ -118,11 +118,14 @@ public class PictureBook extends FRQ9{
 * deals with the compare operations such as having the < > or = sign which compare the values between each other. 
 * Also uses the Mod function which divides the number by two in order to produce a reminder of 0. This is done to see whether the number is even or odd and to see where the number produces a reminder or not. 
 ```
-public class PictureBook extends FRQ9{
-    private String illustrator;
-    
-    public PictureBook(String title, String author, String illustrator){
-      super(title, author);
-      this.illustrator = illustrator;
+public static int gcf(int a, int b){
+    int gcf = 1;
+    int smallNum = a < b ? a : b;
+    for(int i = 1; i <= smallNum; i++){
+        if( (a%i == 0) && (b%i == 0) ){
+            gcf = i;
+        }
     }
+    return gcf;
+  }
 ```
