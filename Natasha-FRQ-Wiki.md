@@ -96,8 +96,8 @@ continued use of getter
        * using variables and methods within a parent class 
 ```public class FRQ9Child extends FRQ9 {
     public Herbivore(String s, String n) {
-    super("herbivore", s, n);```
-  }
+    super("herbivore", s, n);
+  }```
 FRQ10
 using recursion for math operations
 getting inputs to perform various math operations
