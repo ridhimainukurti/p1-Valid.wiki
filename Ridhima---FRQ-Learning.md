@@ -1,5 +1,7 @@
 # Learnings from FRQS:
 
+### [FRQS Link](https://replit.com/@ridhimainukurti/FRQs#Readme.MD) and [FRQ Run Guidelines](https://github.com/ridhimainukurti/p1-Valid/blob/master/RidhimaFRQFolder/FRQReadme.md)
+
 ### FRQ 2 Strings
 
 * deals with the insertsegment method: essentially inserts a segment at the specified location (position) within the string 
