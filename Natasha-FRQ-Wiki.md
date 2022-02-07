@@ -61,11 +61,11 @@ using inputted array to perform calculations
             }
         }
 FRQ7
-using setters
-using getters for indexes
-using toArray()
-using loops for ArrayLists
-    String[] names = new String[this.possibleNames.size()];
+* using setters
+* using getters for indexes
+* using toArray()
+* using loops for ArrayLists
+    ```String[] names = new String[this.possibleNames.size()];
 
     names = this.possibleNames.toArray(names);
 
@@ -75,12 +75,12 @@ using loops for ArrayLists
     this.possibleNames.remove(index);
     names = new String[this.possibleNames.size()];
     names = this.possibleNames.toArray(names);
-    }
+    }```
 FRQ8
 using 2D arrays
 using boolean variables for arrays
 continued use of getter
-  {
+  ```{
     private Plot[][] farmPlots;
   
   public ExperimentalFarm(Plot[][] p)
@@ -96,15 +96,15 @@ continued use of getter
        * using variables and methods within a parent class 
 ```public class FRQ9Child extends FRQ9 {
     public Herbivore(String s, String n) {
-    super("herbivore", s, n);
+    super("herbivore", s, n);```
   }
 FRQ10
 using recursion for math operations
 getting inputs to perform various math operations
-    if (b == 0) { 
+    ```if (b == 0) { 
       return a; 
       } 
       
       else { 
         return (GCF(b, a % b)); 
-        } 
+        } ```
