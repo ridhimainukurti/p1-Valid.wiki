@@ -5,6 +5,7 @@
        * inserting segments into sequences
        * removing segments from sequences
        * inserting at a certain index
+
 `public String removeSegment(String segment){      
       this.sequence = sequence.replaceFirst(segment, "");
       return this.sequence;`
