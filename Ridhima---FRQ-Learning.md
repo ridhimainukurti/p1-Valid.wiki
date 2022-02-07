@@ -76,11 +76,26 @@ for(int i=0; i < itemsList.length; i++){
     }
 ```
 
-
-
-### FRQ 8 Array Lists 
+### FRQ 7 Array Lists
 
 * deals with array lists which are a particular type of data collection that stores objects with a particular data type which in our case was a String of Array Lists 
+* Also deals with toArray method which converts a String Array list to an array using the size of the arraylist in order to maintain the same size when converting to an array of strings 
+```
+public FRQ7(String firstName, String lastName){ 
+  /* to be implemented in part (a) */ 
+  possibleNames = new ArrayList<String>();
+
+    for (int i=0; i < firstName.length(); i++){
+      possibleNames.add(lastName + firstName.substring(0, i + 1));
+    } 
+  
+  }
+```
+
+
+### FRQ 8 2D arrays 
+
+* deals with nested for loops that have two for loops with one loop inside the other. The outside loop doesn't get executed until only the inner loop is executed. 
 * Also deals with 2d Arrays which have the concept of rows and columns which have a sort of key and value pair to them. 
 * Also see the use of lists which again store a particular objects with a certain data type which in our case was Strings again. Based on the list we can traverse through the elements using a for loop that looks at each element and then executes certain commands
 ```
