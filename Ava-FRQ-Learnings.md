@@ -26,7 +26,8 @@ public String removeSegment(String segment){
         System.out.println("pasta.");
       }else {
         System.out.println("fish.");
-      }```
+      }
+```
 
 
 ```public FRQ3(boolean rsvp, int selection, String option1, String option2){
@@ -34,7 +35,8 @@ public String removeSegment(String segment){
       this.selection = selection;
       this.option1 = option1;
       this.option2 = option2;
-    }```
+    }
+```
 
 * FRQ 4
     * finding repeating sequences within strings 
@@ -53,7 +55,8 @@ public String removeSegment(String segment){
                 if(x.length() > lrs.length()) lrs=x;    
             }  
         }  
-        return lrs; ```
+        return lrs; 
+```
 
 * FRQ 5
     * using random
@@ -63,7 +66,8 @@ public String removeSegment(String segment){
 ```public String getHostName(String hostName){
 		System.out.println(hostName);
 		return hostName;
-	}```
+	}
+```
 
 * FRQ6 
     * using loops to iterate through arrays
@@ -76,7 +80,8 @@ public String removeSegment(String segment){
             if(word.lastIndexOf("ing") == word.length() - 3){
                 System.out.println(word);
             }
-        }```
+        }
+```
 
 * FRQ7 
     * using setters
@@ -94,7 +99,8 @@ public String removeSegment(String segment){
     this.possibleNames.remove(index);
     names = new String[this.possibleNames.size()];
     names = this.possibleNames.toArray(names);
-    }```
+    }
+```
 
 * FRQ8 
     * using 2D arrays 
@@ -115,11 +121,13 @@ public String removeSegment(String segment){
        * extends 
        * parent class vs. child class
        * using variables and methods within a parent class 
-```public class FRQ9Child extends FRQ9 {```
+```public class FRQ9Child extends FRQ9 {
+```
 ```public class Herbivore extends FRQ9two {
     public Herbivore(String s, String n) {
     super("herbivore", s, n);
-  }```
+  }
+```
 
 * FRQ10 
     * using recursion for math operations
@@ -131,4 +139,5 @@ public String removeSegment(String segment){
       
       else { 
         return (GCF(b, a % b)); 
-        } ```
+        } 
+```
