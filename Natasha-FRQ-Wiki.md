@@ -40,11 +40,11 @@ FRQ8
 * continued use of getter
 
 FRQ9
-    * using toString() method
-    * understanding inheritance
-       * extends 
-       * parent class vs. child class
-       * using variables and methods within a parent class 
+* using toString() method
+* understanding inheritance
+* extends 
+* parent class vs. child class
+* using variables and methods within a parent class 
 
 FRQ10
 * using recursion for math operations
