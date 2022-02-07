@@ -1,9 +1,7 @@
 FRQ 2
-* displaying sequences
-* creating sequences
-* changing sequences
+* displaying, creating, and changing sequences
 * inserting segments into sequences
-* removing segments from sequences
+* removing and inserting segments from sequences
 * inserting at a certain index
 
 FRQ 3
