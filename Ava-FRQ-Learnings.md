@@ -16,7 +16,6 @@
     * practice with multiple if statements
     * comparing strings
 
-<br>
 `public void printFoodSelection() {
       if (selection == 1) {
         System.out.println("beef.");
@@ -27,7 +26,7 @@
       }else {
         System.out.println("fish.");
       }`
-<br>
+
 
 `public FRQ3(boolean rsvp, int selection, String option1, String option2){
       this.rsvp = rsvp;
@@ -40,7 +39,7 @@
     * finding repeating sequences within strings 
     * using nested loops
     * comparing integers
-<br>
+
 ` public String lcp(String str) {   
         String lrs="";  
         int n = str.length();  
@@ -59,7 +58,7 @@
     * using random
     * using getters with inputs through the console 
     * using multiple variables within java with multiple getters to print a final statement after calling different methods
-<br>
+
 `public String getHostName(String hostName){
 		System.out.println(hostName);
 		return hostName;
