@@ -5,15 +5,18 @@
        * inserting segments into sequences
        * removing segments from sequences
        * inserting at a certain index
-`  public String removeSegment(String segment){
+<br>
+`public String removeSegment(String segment){
       
       this.sequence = sequence.replaceFirst(segment, "");
       return this.sequence;`
+
 
 * FRQ 3
     * understanding the 'this' keyword 
     * practice with multiple if statements
     * comparing strings
+<br>
 `public void printFoodSelection() {
       if (selection == 1) {
         System.out.println("beef.");
