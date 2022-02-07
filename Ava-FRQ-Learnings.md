@@ -1,3 +1,6 @@
+[FRQ Repl](https://replit.com/@avabrooks/Avas-FRQs#Main.java)
+[Github Repo for FRQs](https://github.com/avabrooks/Ava-s-FRQs)
+
 * FRQ 2
     * displaying sequences
     * creating sequences
