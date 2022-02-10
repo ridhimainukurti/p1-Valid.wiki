@@ -4,16 +4,16 @@ We are creating a calendar where students can organize their tasks and schedule 
 * tutors add events to their calendar based on their schedule 
 * view and see their schedule on specific dates through the calendar 
 
-##Model
+## Model
 Store the information or events into the CRUD Database 
 
-##View
+## View
 They will be able to view the calendar page with the ability to add their events on the calendar page 
 
-##Control 
+## Control 
 Be able to store these events by passing an object called events through the main controller --> events contain information such as what tutoring services, tutors, and additional information 
 
-##Code Plan 
+## Code Plan 
 
-**Week 9 and Week 10:** Work on establishing the frontend code where I create the calendar page and then finish up the JavaScript so that the user can add events to the calendar 
-**Week 11:** Work on establishing the backend code by saving the event information into the CRUD database 
+* **Week 9 and Week 10:** Work on establishing the frontend code where I create the calendar page and then finish up the JavaScript so that the user can add events to the calendar. 
+* **Week 11:** Work on establishing the backend code by saving the event information into the CRUD database 
