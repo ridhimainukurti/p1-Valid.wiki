@@ -14,5 +14,6 @@ They will be able to view the calendar page with the ability to add their events
 Be able to store these events by passing an object called events through the main controller --> events contain information such as what tutoring services, tutors, and additional information 
 
 ##Code Plan 
+
 **Week 9 and Week 10:** Work on establishing the frontend code where I create the calendar page and then finish up the JavaScript so that the user can add events to the calendar 
 **Week 11:** Work on establishing the backend code by saving the event information into the CRUD database 
