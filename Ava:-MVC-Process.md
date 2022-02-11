@@ -19,11 +19,29 @@
 
  * Week 10:
      * Redo tutors page to pull with backend(stray from hard coding) 
-     * Profile calendar page w/Ridhima?
+     * One services page
+         * Create similar design template across all different services 
      * Edit logo to get rid of shadow and change from b to w for different modes 
+     * Refine scheduling form to fit database in backend 
+         * Ask more specific questions:
+               * Tutor type necessary etc. 
 
  * Week 11:
-     * 
+     * Connect scheduling tutoring form with calendar in backend to display scheduled events 
+
+## Model
+ * Pull from backend to display on front end through variables 
+     * calendar 
+     * profile
+ 
+## View
+ * Refinement on SASSY
+ * Logo with 2 modes that change 
+ * Similar design templates among similar service pages 
+ * Uniform fonts, colors, and overall theme for all HTML through SCSS
+
+## Control 
+ * 
 
 ## Usage:
  * links to code once finished
