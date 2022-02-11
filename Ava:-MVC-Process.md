@@ -24,7 +24,7 @@
      * Edit logo to get rid of shadow and change from b to w for different modes 
      * Refine scheduling form to fit database in backend 
          * Ask more specific questions:
-               * Tutor type necessary etc. 
+              * Tutor type necessary etc. 
 
  * Week 11:
      * Connect scheduling tutoring form with calendar in backend to display scheduled events 
@@ -41,7 +41,7 @@
  * Uniform fonts, colors, and overall theme for all HTML through SCSS
 
 ## Control 
- * 
+ * Use MVC to allow for user interaction and response through 
 
 ## Usage:
  * links to code once finished
