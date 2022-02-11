@@ -1,11 +1,15 @@
-# Idea: For our MVC project, I will be implementing all our FRQs from repl to IntelliJ, with modifications to ensure user input. They will all be presented on a page on the website with my prior group. In addition to this, I will be 
+# Idea: 
+For our MVC project, I will be implementing all our FRQs from repl to IntelliJ, with modifications to ensure user input. They will all be presented on a page on the website with my prior group. In addition to this, I will be 
 
 # Design: 
-## FRQs - On my about us page, will transfer code from repl to intellij, including necessary modifications to files.
+## FRQs - 
+On my about us page, will transfer code from repl to intellij, including necessary modifications to files.
 
-## 0----- - We'll create a database to store all information inputted by users, using similar structures from input used in some FRQ's and past tech talks shown. It will be on its own page titled "clicker," and will have space for user to input and answer questions about their information, such as grade level and name, and then will have a clicker for the user to submit and pledge. Then it will take them to a page of all stored names that have pledged to the cause.
+## 0----- - 
+We'll create a database to store all information inputted by users, using similar structures from input used in some FRQ's and past tech talks shown. It will be on its own page titled "clicker," and will have space for user to input and answer questions about their information, such as grade level and name, and then will have a clicker for the user to submit and pledge. Then it will take them to a page of all stored names that have pledged to the cause.
 
-# Code plan: We will be implementing the concepts of Model, View and Control in my code plan. 
+# Code plan:
+We will be implementing the concepts of Model, View and Control in my code plan. 
 ## FRQs -
 
 Model: Will be the java classes that we wrote from each FRQ on repl, where each individual FRQ's rules were set. All FRQ's will be tied into one
