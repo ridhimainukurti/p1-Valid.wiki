@@ -1,4 +1,5 @@
-[Week 9 Review Ticket](https://github.com/ridhimainukurti/p1-Valid/issues/44)  [Calendar Ticket](https://github.com/ridhimainukurti/p1-Valid/projects/1)
+* [Week 9 Review Ticket](https://github.com/ridhimainukurti/p1-Valid/issues/44)  
+* [Calendar Ticket](https://github.com/ridhimainukurti/p1-Valid/projects/1)
 ## Project Plan 
 We are creating a calendar where students can organize their tasks and schedule within this calendar by adding events. This relates to our overall theme where we help students catch up with their academics through tutoring services. By having a calendar, these students could be able to organize their schedule with these tutors through there, making it more accessible and easy for both the tutors and the tutees. 
 * tutors add events to their calendar based on their schedule 
