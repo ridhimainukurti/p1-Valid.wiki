@@ -9,7 +9,9 @@ Purpose of Personal Blog: I wanted to have a way to update myself and users on w
 Customer Feedback: Store the information or events into the CRUD Database
 
 ## View
-Customer Feedback: Customers would be able to easily scroll and click on the customer feedback to compare us to different tutoring companies. 
+Customer Feedback: Customers would be able to easily scroll and click on the customer feedback to compare us to different tutoring companies.
+ 
+<img width="1440" alt="Screen Shot 2022-02-11 at 8 31 01 AM" src="https://user-images.githubusercontent.com/72892004/153631141-9491c072-9cab-4a0b-a1a2-3e2e6491a126.png">
 
 Personal Blog: Users will be able to view my updates weekly by pressing on my individual page. Weekly updates will begin from the start of the week and end on the last day of the school week. 
 
