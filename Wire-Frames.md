@@ -29,7 +29,7 @@
 * Background design: [here](https://s3-us-west-2.amazonaws.com/s.cdpn.io/1462889/pat-back.svg)
 * Use Bootstrap for nav bar and templating for most efficient use of sassy
 * Homepage design:
-    * ![](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/resources/static/images/whiteHome.png)
-    * ![](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/resources/static/images/blueHome.png)
+    * Primary color: ![](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/resources/static/images/whiteHome.png)
+    * Secondary color: ![](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/resources/static/images/blueHome.png)
 
 
