@@ -17,6 +17,7 @@
    * [Bootstrap](https://getbootstrap.com/docs/5.0/getting-started/introduction/#starter-template)
    * [Customizing SASS](https://getbootstrap.com/docs/5.0/customize/sass/)
 
+## Design Plan:
 ### Primary and Secondary Colors
  * Primary navy blue: #000080
 ![](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/resources/static/images/blue.png)
@@ -24,5 +25,7 @@
  * Secondary: #006400
 ![](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/resources/static/images/green.png)
       * used as accents across website
+* font: Poppins, sans-serif
+* Background design:[here](https://s3-us-west-2.amazonaws.com/s.cdpn.io/1462889/pat-back.svg)
 
 
