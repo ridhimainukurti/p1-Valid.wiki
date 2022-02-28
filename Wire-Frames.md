@@ -20,5 +20,9 @@
 ### Primary and Secondary Colors
  * Primary navy blue: #000080
 ![](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/resources/static/images/blue.png)
+      * Will be used as highlight for lighter nav bar and primary for the second nav bar
  * Secondary: #006400
 ![](https://github.com/ridhimainukurti/p1-Valid/blob/master/src/main/resources/static/images/green.png)
+      * used as accents across website
+
+
