@@ -6,16 +6,14 @@
         * Show once logged in so that we can pull data to display on calendar individually per person 
 * Get functional tutors backend
     * Pull from backend using a loop for organized card 
-* Fix logo with regular/nighthawk mode 
-    * edit 'shadow' over regular 
-* Fix two modes to where window remembers which mode was selected 
-    * can use example from nighthawkcodingsociety
+* Get Schedule Now Form to work so we can connect with calendar
+    * Potential Easter Egg?
 
 ## Code Plan
  * Week 9:
     * Refine sassy 
     * Redo navbar to fit theme better(more simplistic easier to use for user) 
-         * Get rid of unnecessary items(contact us, calendar now placed on profiel to pull from backend)
+         * Get rid of unnecessary items(contact us, calendar now placed on profile to pull from backend)
 
  * Week 10:
      * Redo tutors page to pull with backend(stray from hard coding) 
@@ -27,7 +25,7 @@
               * Tutor type necessary etc. 
 
  * Week 11:
-     * Connect scheduling tutoring form with calendar in backend to display scheduled events 
+     * Create new table for scheduling form
 
 ## Model
  * Pull from backend to display on front end through variables 
