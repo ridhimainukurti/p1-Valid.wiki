@@ -1,5 +1,6 @@
-* [Week 9 Review Ticket](https://github.com/ridhimainukurti/p1-Valid/issues/44)  
+* [PBL Final Review Ticket](https://github.com/ridhimainukurti/p1-Valid/issues/51)  
 * [Calendar Ticket](https://github.com/ridhimainukurti/p1-Valid/projects/1)
+* [1 minute individual review video](https://www.loom.com/share/d23d70a3c6c84b88adf0ea6107a41d6f)
 ## Project Plan 
 We are creating a calendar where students can organize their tasks and schedule within this calendar by adding events. This relates to our overall theme where we help students catch up with their academics through tutoring services. By having a calendar, these students could be able to organize their schedule with these tutors through there, making it more accessible and easy for both the tutors and the tutees. Also create a sorting algorithm through which students can be able to alphabetically find the tutor they wish to select 
 * tutors add events to their calendar based on their schedule 
